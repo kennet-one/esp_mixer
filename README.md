@@ -11,7 +11,7 @@ sensor replies while using the shared reliable V2 mesh runtime.
 - ESP-IDF 6.0.1
 - 240 MHz, no PSRAM
 - A/B OTA layout with rollback
-- `keemash_mesh_core` v0.6.2
+- `keemash_mesh_core` v0.9.4
 
 ## Hardware
 

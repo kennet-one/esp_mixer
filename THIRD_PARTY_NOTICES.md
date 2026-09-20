@@ -26,5 +26,5 @@ file retains SPDX and copyright attribution.
 
 ## KeeMASH Mesh Core
 
-The firmware consumes `keemash_mesh_core` v0.6.2 from
+The firmware consumes `keemash_mesh_core` v0.9.4 from
 <https://github.com/kennet-one/keemash_core> under GPL-2.0-only.
